@@ -2,7 +2,7 @@
 Mainlayer billing integration.
 
 Mainlayer is a pay-per-use billing platform for AI APIs.
-Base URL: https://api.mainlayer.xyz
+Base URL: https://api.mainlayer.fr
 Authentication: Bearer token via the MAINLAYER_API_KEY environment variable.
 
 This module exposes two public helpers:
@@ -20,7 +20,7 @@ import httpx
 
 logger = logging.getLogger(__name__)
 
-MAINLAYER_BASE_URL = os.environ.get("MAINLAYER_BASE_URL", "https://api.mainlayer.xyz")
+MAINLAYER_BASE_URL = os.environ.get("MAINLAYER_BASE_URL", "https://api.mainlayer.fr")
 MAINLAYER_API_KEY = os.environ.get("MAINLAYER_API_KEY", "")
 REQUEST_TIMEOUT_SECONDS = 10.0
 
